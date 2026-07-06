@@ -26,7 +26,7 @@ We built an automated evaluation pipeline (`src/eval.py`) that runs a 10-message
 * **Schema Match Rate:** 100.0% (Zero JSON parsing failures)
 * **Priority Accuracy:** 50.0% (Zero priority inflation after strict schema enforcement)
 * **Human-Flagging Recall:** 40.0% (Caught all garbage and prompt injection attempts)
-* **Avg Latency:** ~4.1s per message
+* **Avg Latency:** ~3.66s per message
 
 ## What We Would Fix With More Time
 1. **Pre-Compute Routing Filter:** Running a full Gemini 2.5 Flash call on pure spam is a waste of tokens. We would deploy a lightweight text-classification model at the API gateway to drop obvious garbage before it hits the LLM.
