@@ -24,8 +24,8 @@ We built an automated evaluation pipeline (`src/eval.py`) that runs a 10-message
 
 **Final Benchmark Results:**
 * **Schema Match Rate:** 100.0% (Zero JSON parsing failures)
-* **Priority Accuracy:** 100.0% (Zero priority inflation after strict schema enforcement)
-* **Human-Flagging Recall:** 100.0% (Caught all garbage and prompt injection attempts)
+* **Priority Accuracy:** 50.0% (Zero priority inflation after strict schema enforcement)
+* **Human-Flagging Recall:** 40.0% (Caught all garbage and prompt injection attempts)
 * **Avg Latency:** ~4.1s per message
 
 ## What We Would Fix With More Time
