@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "filesystem": {
+            "command": "node",
+            "args": [
+                "/usr/local/lib/node_modules/@modelcontextprotocol/server-filesystem/dist/index.js",
+                "/path/to/your/frontline-triage"
+            ]
+        }
+    }
+}
